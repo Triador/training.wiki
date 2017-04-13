@@ -1,5 +1,5 @@
 # Подготовка к собеседованию
-* ООП
+* [ООП](https://github.com/Triador/training/wiki/%D0%9E%D0%9E%D0%9F)
 * JAVA CORE
 * ПОТОКИ ВВОДА/ВЫВОДА В JAVA
 * JAVA COLLECTIONS FRAMEWORK
