@@ -1,1 +1,1 @@
-[Introduction to Objects/Введение в объекты](https://github.com/Triador/training/wiki/Introduction-to-Objects-%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2-%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D1%8B)
+### [Introduction to Objects/Введение в объекты](https://github.com/Triador/training/wiki/Introduction-to-Objects-%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2-%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D1%8B)
