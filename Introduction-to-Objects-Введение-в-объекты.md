@@ -1,3 +1,11 @@
 _"We cut nature up, organize it into concepts, and ascribe significances as we do, largely because we are parties to an agreement that holds throughout our speech community and is codified in the patterns of our language... we cannot talk at all except by subscribing to the organization and classification of data which the agreement decrees."_ Benjamin Lee Whorf (1897-1941)
 
 _"Мы разделяем окружающий мир на части, объединяем эти части в концепции и приписываем им смысл, в значительной степени потому, что мы являемся участниками соглашения, которое повсеместно поддерживается нашим языковым сообществом, и которое закреплено в структуре нашего языка... мы не можем общаться, не приняв организацию и классификацию данных, которые указаны в этом соглашении."_ Бенджамин Ли Уорф (1897-1941)
+
+The genesis of the computer revolution was in a machine. The genesis of our programming languages thus tends to look like that machine.
+
+Причиной возникновения компьютерной революции являются машины. Поэтому наши языки программирования имеют тенденцию быть ближе к этой машине.
+
+But computers are not so much machines as they are mind amplification tools("bicycles for the mind", as Steve Jobs is fond of saying) and a different kind of expressive medium. As a result, the tools are beginning to look less like machines and more like parts of our mind, and also like forms of expression such as writing, painting, sculpture, animation, filmmaking. Object oriented programming(OOP) is part of this movement toward using the computer as an expressive medium.
+
+Но компьютеры не столько машины, сколько инструменты для усиления разума("велосипеды для ума", как любит говорить Стив Джобс) и еще одно средство самовыражения. В результате инструменты программирования все меньше склоняются к машинам и все больше тяготеют к нашим умам, а также и к другим формам самовыражения, таким как: литературы, живопись, скульптура, анимация, кинематограф. Объектно-ориентированное программирование(ООП) является частью движения к использованию компьютера как средства самовыражения.
