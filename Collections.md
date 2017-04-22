@@ -1,1 +1,1 @@
-## [Хабр/Java собеседование/коллекции](https://github.com/Triador/training/wiki/Collections)
+## [Хабр/Java собеседование/коллекции](https://habrahabr.ru/post/162017/)
