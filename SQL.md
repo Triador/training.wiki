@@ -11,3 +11,14 @@ CREATE TABLE table_name
     email VARCHAR (30);
 );
 ```
+### Table description:
+`DESC table_name;`
+### Delete table:
+`DROP TABLE table_name;`
+### Example of adding data to a table:
+```
+INSERT INTO table_name
+(last_name, first_name, email, birthday)
+VALUES
+('Roman', 'Andreev', 'pro100anton@yandex.ru, '1994-09-05'); 
+```
