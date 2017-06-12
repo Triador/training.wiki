@@ -22,3 +22,15 @@ INSERT INTO table_name
 VALUES
 ('Roman', 'Andreev', 'pro100anton@yandex.ru', '1994-09-05'); 
 ```
+### Select all from table:
+`SELECT * FROM table_name;`
+### Example select with WHERE:
+```
+SELECT * FROM table_name
+WHERE first_name = 'roman';
+```
+### Example of selecting specific field:
+```
+SELECT email FROM table_name
+WHERE last_name = 'andreev';
+```
