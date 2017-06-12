@@ -72,7 +72,7 @@ SELECT drink_name FROM table_name
 WHERE
 calories BETWEEN 30 AND 60;
 ```
-### If you need a lot ORs, you can use IN keyword:
+### If you need a lot of ORs, you can use IN keyword:
 **Instead**
 ```
 SELECT date_name FROM table_name
@@ -89,4 +89,21 @@ SELECT date_name FROM table_name
 WHERE
 rating IN ('innovative', 'fabulous',
 'delightful', 'pretty good');
+```
+**Or NOT IN:**
+```
+SELECT date_name FROM table_name
+WHERE
+rating NOT IN ('innovative', 'fabulous',
+'delightful', 'pretty good');
+```
+### You can use NOT with BETWEEN and LIKE just as you can with IN:
+```
+SELECT drink_name FROM drink_info 
+WHERE NOT carbs BETWEEN 3 AND 5;
+```
+```
+SELECT date_name from black_book 
+WHERE NOT date_name LIKE 'A%' 
+AND NOT date_name LIKE 'B%';
 ```
