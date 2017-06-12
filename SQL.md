@@ -1,9 +1,13 @@
+### Show all databases:
+`SHOW DATABASES;`
 ### Create database: 
 `CREATE DATABASE database_name;`
 ### To use the database:
 `USE database_name`
 ### Example of creating table:
 ```
+### Show all tables:
+`SHOW TABLES;`
 CREATE TABLE table_name
 (
     first_name VARCHAR(20) NOT NULL,
