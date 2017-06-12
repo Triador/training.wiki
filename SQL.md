@@ -6,9 +6,9 @@
 ```
 CREATE TABLE table_name
 (
-    first_name VARCHAR(20);
-    last_name VARCHAR(20);
-    email VARCHAR (30);
+    first_name VARCHAR(20) NOT NULL,
+    last_name VARCHAR(20) NOT NULL,
+    email VARCHAR (30)
 );
 ```
 ### Table description:
@@ -20,5 +20,5 @@ CREATE TABLE table_name
 INSERT INTO table_name
 (last_name, first_name, email, birthday)
 VALUES
-('Roman', 'Andreev', 'pro100anton@yandex.ru, '1994-09-05'); 
+('Roman', 'Andreev', 'pro100anton@yandex.ru', '1994-09-05'); 
 ```
