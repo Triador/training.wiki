@@ -64,4 +64,5 @@ SELECT first_name FROM table_name
 WHERE
 last_name LIKE '%ev';
 ```
-% - This tells your software you're looking for all values in the last_name column that end with 'ev'.
+**%** - This tells your software you're looking for all values in the last_name column that end with 'ev'.
+If you use **_** - the underscore is a stand-in for just one unknown character.
