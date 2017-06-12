@@ -33,19 +33,35 @@ VALUES
 ### Example select with WHERE:
 ```
 SELECT * FROM table_name
-WHERE first_name = 'roman';
+WHERE
+first_name = 'roman';
 ```
 ### Example of selecting specific field:
 ```
 SELECT email FROM table_name
-WHERE last_name = 'andreev';
+WHERE
+last_name = 'andreev';
 ```
 ### Example of selecting with AND and OR:
 ```
 SELECT first_name FROM table_name
-WHERE weight = 20
+WHERE
+weight = 20
 AND
 height > 30
 OR
 last_name = 'andreev';
 ```
+### Selection of zero values:
+```
+SELECT first_name, weight, height FROM table_name
+WHERE 
+email IS NULL;
+```
+### Keyword LIKE:
+```
+SELECT first_name FROM table_name
+WHERE
+last_name LIKE '%ev';
+```
+% - This tells your software you're looking for all values in the last_name column that end with 'ev'.
