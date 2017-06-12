@@ -1,7 +1,7 @@
 ### Create database: 
-`CREATE DATABASE database_name;`
+```CREATE DATABASE database_name;```
 ### To use the database:
-`USE database_name`
+```USE database_name```
 ### Example of creating table:
 ```
 CREATE TABLE table_name
