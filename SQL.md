@@ -12,7 +12,9 @@ CREATE TABLE table_name
 (
     first_name VARCHAR(20) NOT NULL,
     last_name VARCHAR(20) NOT NULL,
-    email VARCHAR (30)
+    email VARCHAR (30),
+    int weight DEC(4,2) NOT NULL DEFAULT 20,25,
+    int height DEC(4,2) DEFAULT 30,44
 );
 ```
 ### Table description:
