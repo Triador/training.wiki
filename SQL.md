@@ -65,4 +65,28 @@ WHERE
 last_name LIKE '%ev';
 ```
 **%** - This tells your software you're looking for all values in the last_name column that end with 'ev'.
-If you use **_** - the underscore is a stand-in for just one unknown character.
+If you use **_**(the underscore) is a stand-in for just one unknown character.
+### Keyword BETWEEN:
+```
+SELECT drink_name FROM table_name
+WHERE
+calories BETWEEN 30 AND 60;
+```
+### If you need a lot ORs, you can use IN keyword:
+**Instead**
+```
+SELECT date_name FROM table_name
+WHERE
+rating = 'innovative'
+OR
+rating = 'fabulous'
+OR
+... ;
+```
+**Use**
+```
+SELECT date_name FROM table_name
+WHERE
+rating IN ('innovative', 'fabulous',
+'delightful', 'pretty good');
+```
