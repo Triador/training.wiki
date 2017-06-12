@@ -40,3 +40,12 @@ WHERE first_name = 'roman';
 SELECT email FROM table_name
 WHERE last_name = 'andreev';
 ```
+### Example of selecting with AND and OR:
+```
+SELECT first_name FROM table_name
+WHERE weight = 20
+AND
+height > 30
+OR
+last_name = 'andreev';
+```
