@@ -17,7 +17,7 @@ SHOW CREATE TABLE my_contacts;
 ### Create table with PRIMARY KEY:
 ```
 CREATE TABLE my_contacts (
-contact_id INT NOT NULL,
+contact_id INT NOT NULL AUTO_INCREMENT,
 last_name varchar(30) default NULL, 
 first_name varchar(20) default NULL, 
 email varchar(50) default NULL,
@@ -43,3 +43,11 @@ This command will display any columns that are indexed and what type of index th
 SHOW WARNINGS;
 ```
 If you get a message on your console that your SQL command has caused warnings, type this to see the actual warnings.
+### Adding a PRIMARY KEY to an existing table
+```
+ALTER TABLE my_contacts
+ADD COLUMN contact_id INT NOT NULL AUTO_INCREMENT FIRST, 
+ADD PRIMARY KEY (contact_id);
+```
+### FIRST NORMAL FORM (1NF)
+Each row of data must contain atomic values, and each row of data must have a unique identifier.
