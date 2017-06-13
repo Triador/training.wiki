@@ -8,5 +8,5 @@ _How will you use this table?_
 3. **Using the list, break down the information about your thing into pieces you can use for organizing your table.**
 _How can you most easily query this table? Do your columns contain atomic data to make your queries short and to the point?_
 ### Here are the official rules of atomic data:
-RULE 1: **A column with atomic data can't have several values of the same type of data in that column.**
+RULE 1: **A column with atomic data can't have several values of the same type of data in that column.**[BR]
 RULE 2: **A table with atomic data can't have multiple columns with the same type of data.**
