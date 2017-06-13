@@ -10,3 +10,19 @@ _How can you most easily query this table? Do your columns contain atomic data t
 ### Here are the official rules of atomic data:
 * RULE 1: **A column with atomic data can't have several values of the same type of data in that column.**
 * RULE 2: **A table with atomic data can't have multiple columns with the same type of data.**
+### To get code CREATE:
+```
+SHOW CREATE TABLE my_contacts;
+```
+### Create table with PRIMARY KEY:
+```
+CREATE TABLE my_contacts (
+contact_id INT NOT NULL,
+last_name varchar(30) default NULL, 
+first_name varchar(20) default NULL, 
+email varchar(50) default NULL,
+status varchar(20) default NULL,
+interests varchar(100) default NULL,
+PRIMARY KEY (contact_id)
+)
+```
