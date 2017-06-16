@@ -1,1 +1,2 @@
-5
+ALTER users
+ADD number VARCHAR(20) NOT NULL LAST;
