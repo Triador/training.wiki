@@ -8,6 +8,7 @@ RENAME TO project_list;
 * MODIFY the data type or position of an existing column * 
 * ADD a column to your table—you pick the data type
 * DROP a column from your table *
+
 *- Possible loss of data may occur, no guarantees offered.
 ADDITIONAL SERVICES
 Rearrange your columns (only available when using ADD)
