@@ -11,7 +11,7 @@ RENAME TO project_list;
 
 *- Possible loss of data may occur, no guarantees offered.
 ADDITIONAL SERVICES
-Rearrange your columns (only available when using ADD)
+* Rearrange your columns (only available when using ADD)
 ### ALTER and CHANGE:
 ```
 ALTER TABLE project_list
