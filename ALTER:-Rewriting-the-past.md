@@ -45,8 +45,8 @@ SELECT SUBSTRING_INDEX(location, ',', 1) FROM my_contacts;
 ```
 t’s “1” because it’s looking for the first comma. If it were “2” it would keep going until it found a second comma and grab everything in front of that.
 ### Here’s a list of some of the more common and helpful string functions:
-**SUBSTRING(your_string, start_position, length)** gives you part of your_string, starting at the letter in the start_position. length is how much of the string you get back.
-**UPPER(your_string) and LOWER(your_string)** will change everything in the string to uppercase or lowercase, respectively.
-**REVERSE(your_string)** does just that; it reverses the order of letters in your string. SELECT REVERSE('spaGHEtti');
-**LTRIM(your_string) and RTRIM(your_string)** returns your string with extra spaces removed from before (to the left of) or after (to the right of) a string.
-**LENGTH(your_string)** returns a count of how many characters are in your string.
+* **SUBSTRING(your_string, start_position, length)** gives you part of your_string, starting at the letter in the start_position. length is how much of the string you get back.
+* **UPPER(your_string) and LOWER(your_string)** will change everything in the string to uppercase or lowercase, respectively.
+* **REVERSE(your_string)** does just that; it reverses the order of letters in your string. SELECT REVERSE('spaGHEtti');
+* **LTRIM(your_string) and RTRIM(your_string)** returns your string with extra spaces removed from before (to the left of) or after (to the right of) a string.
+* **LENGTH(your_string)** returns a count of how many characters are in your string.
