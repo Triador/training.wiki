@@ -1,2 +1,5 @@
-ALTER users
-ADD number VARCHAR(20) NOT NULL LAST;
+### Renaming the table:
+```
+ALTER TABLE projekts
+RENAME TO project_list;
+```
