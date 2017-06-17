@@ -43,7 +43,7 @@ Use SUBSTRING_INDEX()to grab part of the column, or substring. This one will fin
 ```
 SELECT SUBSTRING_INDEX(location, ',', 1) FROM my_contacts;
 ```
-t’s “1” because it’s looking for the first comma. If it were “2” it would keep going until it found a second comma and grab everything in front of that.
+It’s “1” because it’s looking for the first comma. If it were “2” it would keep going until it found a second comma and grab everything in front of that.
 ### Here’s a list of some of the more common and helpful string functions:
 * **SUBSTRING(your_string, start_position, length)** gives you part of your_string, starting at the letter in the start_position. length is how much of the string you get back.
 * **UPPER(your_string) and LOWER(your_string)** will change everything in the string to uppercase or lowercase, respectively.
