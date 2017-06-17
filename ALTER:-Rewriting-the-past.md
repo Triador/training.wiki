@@ -27,7 +27,7 @@ MODIFY COLUMN proj_desc VARCHAR(120);
 ### DROP:
 ```
 ALTER TABLE project list
-DROP COLUMN start date;
+DROP COLUMN start_date;
 ```
 ### DROP PRIMARY KEY:
 ```
