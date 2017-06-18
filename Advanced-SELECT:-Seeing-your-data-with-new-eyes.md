@@ -47,7 +47,7 @@ GROUP BY first_name;
 ### More functions:
 MIN, MAX, COUNT
 
-you can also get a list of the dates with no duplicates with keywords ### DISTINCT:
+you can also get a list of the dates with no duplicates with keywords **DISTINCT**:
 ```
 SELECT DISTINCT sale_date FROM cookie_sales
 ORDER BY sale_date;
