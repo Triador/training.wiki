@@ -18,5 +18,6 @@ It generally makes more sense to leave one-to-one data in your main table, but t
 2. If you have a column containing values you don’t yet know, you can isolate it and avoid NULL values in your main table.
 3. You may wish to make some of your data less accessible. Isolating it can allow you to restrict access to it. For example, if you have a table of employees, you might want to keep their salary information out of the main table.
 4. If you have a large piece of data, a BLOB type for example, you may want that large data in a separate table.
+
 One-to-One: exactly one row of a parent table is related
 to one row of a child table.
