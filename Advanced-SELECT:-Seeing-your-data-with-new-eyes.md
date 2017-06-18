@@ -8,7 +8,8 @@ WHEN action = ‘T' THEN ‘action'
 WHEN gore = ‘T' THEN ‘horror'
 WHEN scifi = ‘T' THEN ‘scifi'
 WHEN for_kids = ‘T' THEN ‘family'
-WHEN cartoon = ‘T' AND rating = 'G' THEN ‘family' ELSE 'misc'
+WHEN cartoon = ‘T' AND rating = 'G' THEN ‘family' 
+ELSE 'misc'
 END;
 ```
 ### ORDER a single column:
