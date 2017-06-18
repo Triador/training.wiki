@@ -48,6 +48,14 @@ GROUP BY first_name;
 MIN, MAX, COUNT
 
 you can also get a list of the dates with no duplicates with keywords DISTINCT:
+```
+SELECT DISTINCT sale_date FROM cookie_sales
+ORDER BY sale_date;
+```
+```
+SELECT COUNT(DISTINCT sale_date)
+FROM cookie_sales;
+```
 ### LIMIT the number of results:
 ```
 SELECT first_name, SUM(sales) 
