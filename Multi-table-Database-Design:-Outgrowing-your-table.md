@@ -21,3 +21,11 @@ It generally makes more sense to leave one-to-one data in your main table, but t
 
 One-to-One: exactly one row of a parent table is related
 to one row of a child table.
+### Patterns of data: one-to-many:
+One-to-many means that a record in Table A can have many matching records in Table B, but a record in Table B can only match one record in Table A.
+### Patterns of data: getting to many-to-many:
+Many woman own many pairs of shoes. If we created a table
+containing women and another table containing shoes to keep
+track of them all, we’d need to link many records to many
+records since more than one woman can own a particular
+make of shoe.
