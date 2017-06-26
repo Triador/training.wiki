@@ -29,3 +29,14 @@ containing women and another table containing shoes to keep
 track of them all, we’d need to link many records to many
 records since more than one woman can own a particular
 make of shoe.
+### Patterns of data: we need a junction table
+We need a table to step in between these two many-to-many tables and simplify the relationships to one-to-many. This table will hold all the woman_id values along with the shoe_id values. We need what is called a junction table, which will contain the primary key columns of the two tables we want to relate.
+### Second Normal Form or 2NF: 
+* Rule 1: Be in 1NF
+* Rule 2: Have no partial
+functional dependencies.
+### Third Normal Form or 3NF:
+* Rule 1: Be in 2NF
+* Rule 2: Have no transitive dependencies
+A transitive functional dependency means that any non-key column is related to any of the other non-key columns.
+If changing any of the non-key columns might cause any of the other columns to change, you have a transitive dependency.
